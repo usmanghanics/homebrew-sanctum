@@ -2,8 +2,7 @@ cask "sanctum" do
   version "0.4.2"
   sha256 "b2960dd8fdf5952f17397269b2a48ace1c4bc1e52f5d5c4ef0fc4b3d2ec3a117"
 
-  url "https://github.com/usmanghanics/sanctum-releases/releases/download/v#{version}/Sanctum-#{version}.pkg",
-      verified: "github.com/usmanghanics/sanctum-releases/"
+  url "https://github.com/usmanghanics/sanctum-releases/releases/download/v#{version}/Sanctum-#{version}.pkg"
   name "Sanctum"
   desc "Checks what AI agents do on your computer before it happens"
   homepage "https://getsanctum.vercel.app/"
@@ -16,7 +15,7 @@ cask "sanctum" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   pkg "Sanctum-#{version}.pkg"
 
