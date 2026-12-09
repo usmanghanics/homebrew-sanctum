@@ -5,7 +5,7 @@ cask "sanctum" do
   url "https://github.com/usmanghanics/sanctum-releases/releases/download/v#{version}/Sanctum-#{version}.pkg"
   name "Sanctum"
   desc "Checks what AI agents do on your computer before it happens"
-  homepage "https://getsanctum.vercel.app/"
+  homepage "https://sanctumfyp.vercel.app/"
 
   livecheck do
     url "https://raw.githubusercontent.com/usmanghanics/sanctum-releases/main/latest.json"
