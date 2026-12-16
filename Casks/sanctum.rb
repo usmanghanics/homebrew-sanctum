@@ -1,6 +1,6 @@
 cask "sanctum" do
-  version "0.6.3"
-  sha256 "97fcf62f493d31019773c7fbc4b5cfd7a3a2df0a3f8b186eb5349b815f273eb7"
+  version "0.7.0"
+  sha256 "271b1501672d03a9a62fa833499a780295babf7ce19b373cdcdc1aaf210aaf04"
 
   url "https://github.com/usmanghanics/sanctum-releases/releases/download/v#{version}/Sanctum-#{version}.pkg"
   name "Sanctum"
